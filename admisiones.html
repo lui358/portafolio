@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De un anuncio a un alumno | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Sigue a un interesado desde el anuncio hasta su primera clase, con llamadas, accesos y pagos automatizados.">
+<meta property="og:title" content="De un anuncio a un alumno | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Sigue a un interesado desde el anuncio hasta su primera clase, con llamadas, accesos y pagos automatizados.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/admisiones-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="index.html#isep">Volver a ISEP</a><h1>De un anuncio a un alumno</h1><p>En ISEP programé módulos de Odoo para que ningún interesado se perdiera entre el anuncio, la llamada y la inscripción. Aquí puedes llevar uno hasta su primera clase.</p></div></div>
+<div class="dia"><strong class="reloj" id="hora"></strong><span class="aviso" id="pendiente" role="status"></span><span class="mandos"><button type="button" id="siguiente">Ir a lo que sigue</button><button type="button" id="una">Avanzar 1 hora</button><button type="button" id="reiniciar">Reiniciar</button></span></div>
+<ol id="etapas" class="etapas ocho" aria-label="Etapas"></ol>
+<div class="dos admision"><div class="panel" id="paso" aria-live="polite"><p class="dato" id="quien"></p><h2 id="titulo"></h2><p id="texto"></p><div id="mandos" class="pila"></div></div>
+<div class="panel"><div class="fila"><h2>Interesados</h2><button type="button" id="nuevo"></button></div><ul id="lista" class="filas personas"></ul></div></div>
+<div class="dos admision"><div class="panel"><h2>Lo que hizo el sistema</h2><ul id="bitacora" class="bitacora corta" tabindex="0" aria-label="Historial"></ul></div>
+<div class="panel"><h2>Lo que puede ver en el campus</h2><p id="nivel"></p><ul id="campus" class="filas permisos"></ul></div></div>
+<section class="bloque"><h2>Las reglas que cuidan el proceso</h2><div class="tabla"><table><thead><tr><th scope="col">Momento</th><th scope="col">Regla</th></tr></thead><tbody>
+<tr><th scope="row">Llamadas</th><td>Cruzan la hora del cliente, el horario del asesor y sus espacios libres.</td></tr>
+<tr><th scope="row">Prueba</th><td>Clave de 2 a 3 horas. Solo abre el tema 1 y nunca acredita actividades.</td></tr>
+<tr><th scope="row">Segunda llamada</th><td>Antes de 12 horas y cerca de la hora en que llegó el lead. Si no hay espacio, avisa a coordinación.</td></tr>
+<tr><th scope="row">Pago</th><td>Abre temas y objetivos, pero no clases.</td></tr>
+<tr><th scope="row">Alumno</th><td>Solo con el pago acreditado y todos los documentos.</td></tr>
+<tr><th scope="row">Calificaciones</th><td>Nacen en Moodle y se ven en Odoo. Cada calificación queda ligada a su alumno y a su curso. Un aviso repetido no se cuenta dos veces.</td></tr><tr><th scope="row">Bases de datos</th><td>Cada etapa queda registrada: la base de Odoo (PostgreSQL) guarda el expediente y la de Moodle (MariaDB), el avance en el campus.</td></tr></tbody></table></div></section>
+<section class="bloque"><h2>Cómo entra un lead</h2><p class="lectura">Meta y Google mandan los datos con formas distintas. El módulo los deja iguales y reconoce a quien ya había llegado.</p><div class="dos"><div><h3>Como llega</h3><pre id="crudo" tabindex="0"></pre></div><div><h3>Como se registra</h3><pre id="limpio" tabindex="0"></pre><button type="button" id="repetir">Enviar el mismo lead otra vez</button></div></div></section>
+<p class="nota">Es una recreación en JavaScript con personas, precios y horarios ficticios. Los importes son puntos (pts), no dinero. No envía correos, no llama y no se conecta a Odoo, Moodle, Meta ni Google. <a href="https://github.com/lui358/portafolio/blob/main/js/admisiones.js">Ver el código de las reglas</a>.</p>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Integración de sistemas y automatización de procesos</p></div><div><h2>Proyecto real similar</h2><p>Módulos de Odoo para admisiones en ISEP, conectados con el campus en Moodle.</p></div><div><h2>Con qué lo hice</h2><p>Odoo, Moodle, bases de datos de Odoo (PostgreSQL) y de Moodle (MariaDB), SQLite para pruebas locales, Meta Ads, Google Ads y marcador automático. <a href="casos/campus.html">Ver los campus</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>
