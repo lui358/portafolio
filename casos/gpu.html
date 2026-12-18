@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El servidor de IA que se apagaba solo | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Cinco apagados en ocho días, en un equipo del que dependían varios sistemas.">
+<meta property="og:title" content="El servidor de IA que se apagaba solo | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Cinco apagados en ocho días, en un equipo del que dependían varios sistemas.">
+<link rel="icon" href="../icono.svg">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<header><div class="ancho">
+<a href="../index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="../centro.html">Centro de control</a><a href="../tecnologia.html">Tecnología</a><a href="../index.html#casos">Casos</a><a href="../index.html#trayectoria">Trayectoria</a><a href="../index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<article class="ancho lectura hero"><h1>El servidor de IA que se apagaba solo</h1><p>Cinco apagados en ocho días, en un equipo del que dependían varios sistemas.</p></article>
+<section><div class="ancho lectura"><h2>Qué pasaba</h2><p>El servidor se apagaba sin aviso. Parecía saturación de disco o de procesador, pero los dos estaban lejos de su límite.</p><p>Los registros del sistema mostraron la causa: la tarjeta gráfica llegaba a 110 °C y el equipo se apagaba para protegerse. Cada consulta al modelo de IA la hacía pasar de unos 57 °C a más de 105 °C en segundos.</p></div></section>
+<section><div class="ancho lectura"><h2>Qué decidí</h2><p>Primero medir, después cambiar. Puse un intermediario entre los sistemas y el modelo para saber quién pedía qué y cuánto costaba.</p><ol class="flujo"><li><strong>Sistemas</strong>Piden análisis</li><li><strong>Regulador</strong>Ordena por prioridad y une solicitudes iguales</li><li><strong>GPU limitada</strong>Atiende con menos potencia</li></ol><p>Atender de una en una ayudó, pero no bastó: una sola consulta todavía provocaba el pico. Faltaba limitar la potencia de la tarjeta.</p></div></section>
+<section><div class="ancho lectura"><h2>Qué resultó</h2><div class="tabla"><table><thead><tr><th>Límite de potencia</th><th>Temperatura en los picos</th></tr></thead><tbody><tr><td>330 W, original</td><td>Hasta 110 °C</td></tr><tr><td>281 W</td><td>90 a 93 °C</td></tr><tr><td>231 W</td><td>Cerca de 80 °C</td></tr></tbody></table></div><p>Con 231 W las consultas siguieron tardando lo mismo, entre 6 y 9 segundos.</p></div></section>
+<section><div class="ancho lectura"><h2>Qué aprendí</h2><p>La primera solución razonable puede resolver solo la mitad. Sin mediciones habría dado el problema por cerrado después de poner la fila de espera.</p><a class="boton lleno" href="../demo.html">Probar el regulador</a></div></section>
+
+</main>
+<footer><div class="ancho">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

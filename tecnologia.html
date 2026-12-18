@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecnología y método | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Qué tecnologías usa Luis Castro, en qué proyectos, por qué las eligió y cómo los documenta.">
+<meta property="og:title" content="Tecnología y método | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Qué tecnologías usa Luis Castro, en qué proyectos, por qué las eligió y cómo los documenta.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header><div class="ancho">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho">
+<div class="sala-cabeza"><div><h1>Qué uso, dónde y por qué</h1><p>Los proyectos de esta página existen y los construí en mi trabajo actual. No nombro a la empresa ni muestro sus datos.</p></div></div>
+<section class="bloque"><h2>Cómo se conectan las piezas</h2><ol class="capas">
+<li><strong>Dispositivos</strong><span>Cámaras IP, grabadores, lectores de acceso, radios, báscula industrial con Raspberry Pi</span></li>
+<li><strong>Captura</strong><span>RTSP, HLS, puerto serial, eventos HTTP, correo, Telegram</span></li>
+<li><strong>Servicios</strong><span>Python con FastAPI, Go, contenedores Docker</span></li>
+<li><strong>Datos</strong><span>MongoDB, PostgreSQL, archivos en NAS con respaldo</span></li>
+<li><strong>Inteligencia</strong><span>YOLO, OpenCV, OCR, modelos LLaMA y Qwen en servidor propio</span></li>
+<li><strong>Personas</strong><span>Aplicaciones React, reportes PDF y Excel, mensajes al celular</span></li></ol></section>
+<section class="bloque"><h2>Dónde usé cada tecnología</h2><ul class="proyectos-reales"><li><h3>Plataforma de monitoreo</h3><p>Más de 190 cámaras, 20 módulos, inventario, radios y avisos en un solo lugar.</p><p class="tec">React, Vite, FastAPI, MongoDB, Docker, FFmpeg, YOLO, PaddleOCR, React Flow, Telegram</p></li><li><h3>Inteligencia de negocio</h3><p>Costos por fórmula y 10 años de ventas migrados de un servidor SQL a PostgreSQL.</p><p class="tec">Go, PostgreSQL, MongoDB, React, Recharts, Python, Streamlit</p></li><li><h3>Inventario y reportes</h3><p>Entradas, salidas y cierre mensual que se envía solo.</p><p class="tec">FastAPI, PostgreSQL, MongoDB, ReportLab, OpenPyXL, correo SMTP</p></li><li><h3>Refacciones y compras</h3><p>Folio, cotizaciones, presupuesto, entrega y factura, con permisos por puesto.</p><p class="tec">PostgreSQL, Docker, PDF, roles y bitácora</p></li><li><h3>Cámaras en el celular</h3><p>Consulta remota con PIN y permisos, sin exponer los grabadores.</p><p class="tec">FastAPI, OpenCV, Telegram, túnel seguro</p></li><li><h3>Regulador de IA</h3><p>Una sola fila para todas las consultas. Lo urgente pasa primero y lo repetido se comparte.</p><p class="tec">Python, Ollama, LLaMA, Qwen, GPU AMD, Linux</p></li><li><h3>Báscula industrial</h3><p>Cada pesaje queda registrado con su fotografía.</p><p class="tec">Raspberry Pi, Python, puerto serial</p></li><li><h3>Punto de venta</h3><p>Prototipo con transacciones seguras y eventos entre servicios.</p><p class="tec">Go, PostgreSQL, NATS, React</p></li></ul></section>
+<section class="bloque"><h2>Por qué elegí una y no otra</h2><div class="tabla"><table><thead><tr><th scope="col">Decisión</th><th scope="col">Motivo</th><th scope="col">Lo que cuesta</th></tr></thead><tbody>
+<tr><th scope="row">MongoDB para monitoreo</th><td>Cada equipo reporta datos distintos y cambian seguido.</td><td>Las reglas de integridad se cuidan en la aplicación.</td></tr>
+<tr><th scope="row">PostgreSQL para costos</th><td>Fórmulas, periodos e insumos se relacionan y deben cuadrar.</td><td>Cada cambio de estructura se planea.</td></tr>
+<tr><th scope="row">React en las pantallas</th><td>Muchas piezas cambian a la vez y se reutilizan entre módulos.</td><td>Necesita compilarse y mantenerse al día.</td></tr>
+<tr><th scope="row">Go en la API de costos</th><td>Un solo programa, ligero y rápido con muchos registros.</td><td>El equipo conoce mejor Python.</td></tr>
+<tr><th scope="row">IA en servidor propio</th><td>La información no sale de la empresa.</td><td>Hay que cuidar la GPU, la temperatura y los turnos.</td></tr>
+</tbody></table></div></section>
+<section class="bloque"><h2>Cómo decido con apoyo de la IA</h2><ol class="flujo"><li><strong>La IA propone</strong>Lee reportes, imágenes y código</li><li><strong>Las reglas verifican</strong>Formato, límites y contradicciones</li><li><strong>Una persona decide</strong>Lo importante no se aprueba solo</li><li><strong>Queda registro</strong>Qué se decidió, quién y por qué</li></ol>
+<p class="lectura">Un ejemplo: el servidor de IA se apagaba y todo apuntaba a exceso de trabajo. Los registros mostraron que era temperatura. Se limitó la potencia, se midió de nuevo y bajó de 110 °C a 80 °C. <a href="casos/gpu.html">Leer el caso</a>.</p></section>
+<section class="bloque"><h2>Cómo llevo varios proyectos a la vez</h2><ol class="pasos-metodo">
+<li><h3>Entender</h3><p>Hablo con quien hace el trabajo. Resultado: lista de necesidades y responsable.</p></li>
+<li><h3>Diseñar</h3><p>Defino piezas, datos y límites. Resultado: diagrama y decisiones escritas.</p></li>
+<li><h3>Repartir</h3><p>Cada tarea tiene dueño, fecha y forma de comprobarla. Resultado: tablero compartido.</p></li>
+<li><h3>Ensayar</h3><p>Pruebo con una copia, nunca primero en producción. Resultado: plan de regreso.</p></li>
+<li><h3>Publicar</h3><p>Cambio pequeño, respaldo previo y aviso a los usuarios. Resultado: bitácora.</p></li>
+<li><h3>Vigilar</h3><p>Mido y aviso si algo se sale de lo normal. Resultado: reporte y mejora.</p></li></ol></section>
+<section class="bloque"><h2>Así documento</h2><p class="lectura">Ejemplos con el formato que uso. El contenido es ficticio.</p>
+<details><summary>Decisión de arquitectura</summary><dl class="ficha"><div><dt>Tema</dt><dd>Dónde guardar el historial de ventas</dd></div><div><dt>Contexto</dt><dd>Cada venta trae sus partidas y casi nunca se modifica.</dd></div><div><dt>Opciones</dt><dd>Tablas relacionadas o un documento por venta.</dd></div><div><dt>Decisión</dt><dd>Un documento por venta, con índice por fecha.</dd></div><div><dt>Consecuencia</dt><dd>Consultar es simple. Los catálogos siguen en PostgreSQL.</dd></div></dl></details>
+<details><summary>Plan de cambio y regreso</summary><dl class="ficha"><div><dt>Cambio</dt><dd>Mover la base de datos a un servidor propio.</dd></div><div><dt>Antes</dt><dd>Respaldo, ensayo completo y conteo por colección.</dd></div><div><dt>Durante</dt><dd>Pausar la escritura, copiar lo nuevo y comparar.</dd></div><div><dt>Regreso</dt><dd>Si un conteo no coincide, se vuelve a la base anterior.</dd></div><div><dt>Después</dt><dd>La base anterior se conserva sin cambios como reserva.</dd></div></dl></details>
+<details><summary>Análisis de incidente</summary><dl class="ficha"><div><dt>Qué pasó</dt><dd>Los videos de la mañana salieron con imágenes viejas.</dd></div><div><dt>Causa</dt><dd>El proceso de video se detuvo y nadie lo vigilaba.</dd></div><div><dt>Arreglo</dt><dd>Un vigilante revisa cada pocos segundos y lo reinicia.</dd></div><div><dt>Prevención</dt><dd>Aviso a Sistemas después de tres fallas seguidas.</dd></div></dl></details>
+<details><summary>Manual por puesto</summary><dl class="ficha"><div><dt>Quien solicita</dt><dd>Crea el folio y agrega una foto de la pieza.</dd></div><div><dt>Compras</dt><dd>Captura cotizaciones y las compara.</dd></div><div><dt>Dirección</dt><dd>Autoriza o devuelve con un motivo.</dd></div><div><dt>Almacén</dt><dd>Recibe, firma y cierra el folio.</dd></div></dl></details></section>
+<section class="bloque"><h2>Este sitio también es una prueba</h2><p class="lectura">El tablero de datos está hecho en React. Las demás páginas usan JavaScript sin librerías, porque no necesitaban más. Cada cambio pasa por pruebas automáticas antes de publicarse.</p><div class="acciones"><a class="boton lleno" href="datos.html">Abrir el tablero de datos</a><a class="boton" href="video.html">Ver el servicio de video</a></div></section>
+</div>
+</main>
+<footer><div class="ancho">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

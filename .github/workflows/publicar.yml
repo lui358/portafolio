@@ -1,0 +1,33 @@
+name: Probar y publicar
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm ci
+      - run: npm test
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 prueba_rtsp_hls.py
+        working-directory: ejemplos
+  publicar:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: probar
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.pub.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm ci && npm run build
+      - run: mkdir sitio && cp -r *.html icono.svg css js casos ejemplos sitio/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: sitio }
+      - id: pub
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costos y ventas | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Cambia el precio de un insumo y mira el margen de cada producto.">
+<meta property="og:title" content="Costos y ventas | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Cambia el precio de un insumo y mira el margen de cada producto.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/costos-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="centro.html">Volver al centro de control</a><h1>¿Y si sube un insumo?</h1><p>El precio de un insumo cambia el margen de cada fórmula. Mejor saberlo antes de vender.</p></div></div>
+<div id="dia" class="dia"></div>
+<div class="dos"><div class="panel"><h2>Margen por producto</h2><label for="insumo1">Precio del insumo 1: <strong id="precio"></strong></label><input id="insumo1" type="range" min="80" max="150" step="1"><p id="cambio" class="nota"></p><ul id="productos" class="filas"></ul></div>
+<div class="panel"><h2>Resultado del día</h2><table class="cuentas"><tbody id="partidas"></tbody></table><p class="nota">Las pérdidas por lluvia vienen de la planta. Las piezas, de refacciones.</p></div></div>
+<p class="nota">Recetas, precios y márgenes inventados. Los importes son puntos (pts), no dinero. El resultado usa la fórmula del alimento 1 para todo lo vendido.</p>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Modelado de datos y apoyo a decisiones</p></div><div><h2>Proyecto real similar</h2><p>Plataforma de costos por fórmula, con mano de obra y gastos indirectos.</p></div><div><h2>Con qué lo hice</h2><p>Go, PostgreSQL, React, ETL. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

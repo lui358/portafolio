@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cámaras y avisos | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Cámaras públicas de ejemplo y reglas que deciden quién recibe cada aviso.">
+<meta property="og:title" content="Cámaras y avisos | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Cámaras públicas de ejemplo y reglas que deciden quién recibe cada aviso.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/camaras-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="centro.html">Volver al centro de control</a><h1>Lo importante es quién se entera</h1><p>Una cámara solo muestra. El sistema decide si algo merece un mensaje, a quién y con qué urgencia.</p></div></div>
+<div id="dia" class="dia"></div>
+<div id="muro" class="muro"></div>
+<p class="lectura">Aquí se ven con el reproductor de su autor. Con cámaras propias, el video llega por RTSP. <a href="video.html">Mira cómo se construye ese servicio</a>.</p>
+<div class="dos"><div class="panel"><h2>Prueba un aviso</h2>
+<fieldset class="roles"><legend>Turno</legend><label><input type="radio" name="turno" value="dia"> Día</label><label><input type="radio" name="turno" value="noche" checked> Noche</label></fieldset>
+<div id="sucesos" class="botones"></div><ol id="ruta" class="cadena vertical" aria-live="polite"></ol></div>
+<div class="panel"><h2>Mensajes de hoy</h2><ul id="mensajes" tabindex="0" aria-label="Mensajes de hoy"></ul></div></div>
+<p class="nota">Las cámaras son transmisiones públicas de sus autores, mostradas con el reproductor de YouTube. No pertenecen a mis proyectos y aquí no se graban ni se analizan. Los avisos son simulados.</p>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Integración de dispositivos y avisos</p></div><div><h2>Proyecto real similar</h2><p>Más de 190 cámaras integradas y 29 emisores de mensajes en un tablero.</p></div><div><h2>Con qué lo hice</h2><p>RTSP, FFmpeg, YOLO, OpenCV, Telegram. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

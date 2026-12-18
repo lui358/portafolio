@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bóveda de documentos | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Haz una pregunta a una bóveda de documentos que respeta los permisos de cada persona.">
+<meta property="og:title" content="Bóveda de documentos | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Haz una pregunta a una bóveda de documentos que respeta los permisos de cada persona.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/boveda-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho hero" style="padding-bottom:1rem"><a class="volver" href="centro.html">Volver al centro de control</a><h1>Pregúntale a los documentos</h1>
+<p>Manuales, políticas y contratos se convierten en texto simple que una IA puede consultar. Cada persona recibe solo lo que le corresponde.</p></div>
+<div class="ancho" style="padding-bottom:3rem"><div class="demo">
+<div class="panel"><h2>Tu pregunta</h2>
+<fieldset class="roles"><legend>Entrar como</legend><label><input type="radio" name="rol" value="operacion" checked> Operación</label><label><input type="radio" name="rol" value="direccion"> Dirección</label></fieldset>
+<form id="form"><label for="pregunta">Escribe o elige un ejemplo</label><input id="pregunta" autocomplete="off" maxlength="200"><button class="lleno">Preguntar</button></form>
+<div class="botones" style="margin-top:.9rem"><button type="button" data-p>¿Qué hago si vibra el molino?</button><button type="button" data-p>¿Qué hacemos con los silos si viene lluvia?</button><button type="button" data-p>¿Cuál es el margen del alimento 1?</button></div>
+<div id="respuesta" role="status"><p class="nota">Prueba la pregunta del margen con los dos accesos.</p></div></div>
+<div class="panel"><h2>La bóveda</h2><ul id="docs"></ul></div>
+</div>
+<p class="nota" style="margin-top:1.5rem">La búsqueda y los permisos funcionan de verdad, en tu navegador. La respuesta cita el documento; no usa un modelo de IA. Todos los documentos son ficticios. <a href="casos/migracion.html">Lee el caso</a>.</p><aside class="prueba"><div><h2>De mi CV</h2><p>IA aplicada con control de acceso</p></div><div><h2>Proyecto real similar</h2><p>Conversión de documentos a texto para modelos que funcionan en servidor propio.</p></div><div><h2>Con qué lo hice</h2><p>Python, Markdown, LLaMA, Qwen. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

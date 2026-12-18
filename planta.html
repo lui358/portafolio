@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planta y producción | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Toma el control de una planta simulada: cuatro decisiones, seis áreas y un solo tablero.">
+<meta property="og:title" content="Planta y producción | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Toma el control de una planta simulada: cuatro decisiones, seis áreas y un solo tablero.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/planta-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="centro.html">Volver al centro de control</a><h1>Hoy diriges tú</h1><p>Seis áreas trabajan al mismo tiempo. Cuatro veces en el día, algo necesitará tu decisión. Mira cómo reaccionan todas.</p></div>
+<div class="mandos"><button id="pausa">Pausar</button><button id="rapido">Acelerar</button><button id="reiniciar">Reiniciar</button></div></div>
+<dl class="signos">
+<div><dt>Hora en la planta</dt><dd id="hora"></dd><dd>Cierre a las 18:00</dd></div>
+<div><dt>Clima</dt><dd id="clima"></dd><dd id="viento"></dd></div>
+<div><dt>Producción</dt><dd id="prod"></dd><dd id="prodmeta"></dd></div>
+<div><dt>Ventas</dt><dd id="ventas"></dd><dd id="ventasmeta"></dd></div>
+<div><dt>Documentos leídos</dt><dd id="docs"></dd><dd>Reportes y bitácoras</dd></div></dl>
+<div class="tablero">
+<div class="t-izq"><div class="panel" id="mapa"><h2>La planta ahora</h2></div>
+<div class="panel"><h2>Áreas</h2><ul id="areas"></ul></div></div>
+<div class="t-der">
+<div class="panel t-dec" id="decision" role="status"></div>
+<div class="panel t-msj"><h2>Mensajes a los equipos</h2><ul id="mensajes" tabindex="0" aria-label="Mensajes a los equipos"></ul></div>
+</div>
+<div class="panel t3"><h2>Ventas del día</h2><svg class="grafica" viewBox="0 0 400 150" preserveAspectRatio="none" role="img" aria-label="Ventas acumuladas contra la meta del día"><polygon id="area"/><line id="ritmo" x1="0" x2="400" y1="46" y2="46"/><polyline id="linea"/></svg><p class="nota" style="margin:.5rem 0 0">La línea punteada es la meta: 17,600 puntos.</p></div>
+<div class="panel t3"><h2>Materia prima en silos</h2><ul class="medidas" id="insumos"></ul></div>
+<div class="panel t3"><h2>Otros proyectos</h2><ul class="medidas" id="proyectos"></ul></div>
+<div class="panel t12"><h2>Resumen para dirección</h2><ul id="resumen"></ul><p class="nota" style="margin:0">Aquí lo generan reglas. En un sistema real lo redacta un modelo de IA a partir de los reportes.</p></div>
+</div>
+<p class="nota">Los importes son puntos (pts), no dinero. Planta, cifras, clima y mensajes ficticios. <a href="casos/monitoreo.html">Conoce el caso real</a>.</p>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Arquitectura de software</p></div><div><h2>Proyecto real similar</h2><p>Plataforma de monitoreo con 20 módulos que comparten una sola fuente de datos.</p></div><div><h2>Con qué lo hice</h2><p>FastAPI, React, MongoDB, Docker. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

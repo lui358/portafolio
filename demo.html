@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo: regulador de IA | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Simulación interactiva de un regulador que protege un servidor de IA.">
+<meta property="og:title" content="Demo: regulador de IA | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Simulación interactiva de un regulador que protege un servidor de IA.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/demo.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho hero" style="padding-bottom:1rem"><a class="volver" href="centro.html">Volver al centro de control</a><h1>Protege el servidor de IA</h1>
+<p>Varias áreas piden análisis al mismo tiempo. Envía una ráfaga con el regulador encendido; luego apágalo y repite.</p></div>
+<div class="ancho" style="padding-bottom:3rem"><div class="demo">
+<div class="panel"><h2>Solicitudes</h2>
+<label class="interruptor"><input type="checkbox" id="activo" checked> Regulador</label><p class="nota" id="modo"></p>
+<div class="botones"><button class="lleno" id="rafaga">Enviar ráfaga de 6</button><button data-tipo="alerta">Alerta de seguridad, prioridad alta</button><button data-tipo="reporte">Resumen de reporte, prioridad media</button><button data-tipo="fotos">Clasificar fotos, prioridad baja</button><button id="reiniciar">Empezar de nuevo</button></div>
+<p id="aviso" role="status"></p></div>
+<div class="panel"><h2>Servidor</h2>
+<div class="alarma" id="apagado" role="alert" hidden><strong>El servidor se apagó por calor.</strong> Se perdieron las tareas pendientes. Presiona «Empezar de nuevo».</div>
+<div class="temp" id="temp">45 °C</div><div class="riel"><div id="barra"></div></div><div class="escala"><span>30 °C</span><span>Se apaga a 110 °C</span></div>
+<h3 style="margin-top:1.25rem">Usando la GPU</h3><ul class="tareas" id="curso"></ul>
+<h3>En espera</h3><ul class="tareas" id="cola"></ul>
+<dl class="resumen"><div><dt>Temperatura máxima</dt><dd id="maxima"></dd></div><div><dt>Solicitudes atendidas</dt><dd id="hechas"></dd></div><div><dt>Análisis ahorrados</dt><dd id="ahorradas"></dd></div></dl></div>
+</div>
+<p class="nota" style="margin-top:1.5rem">Es un modelo simplificado con datos ficticios, inspirado en <a href="casos/gpu.html">un caso real</a>.</p><aside class="prueba"><div><h2>De mi CV</h2><p>Análisis de causa raíz y operación de IA</p></div><div><h2>Proyecto real similar</h2><p>Regulador central que protege la GPU y da prioridad a lo urgente.</p></div><div><h2>Con qué lo hice</h2><p>Python, Ollama, Linux, GPU. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

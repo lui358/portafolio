@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análisis de datos | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Cinco años de ventas inventadas para explorar: tablero en React y consultas SQL y MongoDB.">
+<meta property="og:title" content="Análisis de datos | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Cinco años de ventas inventadas para explorar: tablero en React y consultas SQL y MongoDB.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/datos.bundle.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="centro.html">Volver al centro de control</a><h1>Cinco años de ventas, una pregunta a la vez</h1><p>Elige un periodo, un producto o un día. Todo el tablero responde. Los productos y las cifras son inventados, y los importes son puntos (pts), no dinero.</p></div></div>
+<div id="tablero-datos"><p class="nota">Preparando los datos…</p></div>
+<section class="bloque"><h2>Antes del tablero: limpiar los datos</h2><p class="lectura">Un reporte vale lo que valen sus datos. Esta es la limpieza que ocurre antes de guardarlos.</p><div id="limpieza"></div></section>
+<section class="bloque"><h2>Cómo se organiza el almacén</h2><p class="lectura">En el centro están los hechos: cada partida vendida. Alrededor, las formas de preguntar por ellos. Es un modelo estrella.</p>
+<div class="estrella"><div class="dim">dim_fecha<span>Día, mes, año</span></div><div class="dim">dim_producto<span>Nombre, precio</span></div><div class="dim">dim_canal<span>Canal 1, 2 y 3</span></div><div class="hecho">hechos_ventas<span>Venta, cantidad, importe</span></div></div></section>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Análisis de datos, ETL y almacén de datos</p></div><div><h2>Proyecto real similar</h2><p>Migración de 10 años de ventas, casi 1 millón de registros, de un servidor SQL a PostgreSQL. Esos datos son privados.</p></div><div><h2>Con qué lo hice</h2><p>React, Go, PostgreSQL, MongoDB, Python. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

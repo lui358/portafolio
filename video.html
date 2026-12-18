@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video en vivo con RTSP | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Cómo llega el video de una cámara al navegador, con código que se puede ejecutar.">
+<meta property="og:title" content="Video en vivo con RTSP | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Cómo llega el video de una cámara al navegador, con código que se puede ejecutar.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/video-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="centro.html">Volver al centro de control</a><h1>De la cámara al navegador</h1><p>Las cámaras IP transmiten en RTSP y los navegadores no lo reproducen. Este servicio hace el puente y se recupera solo cuando algo falla.</p></div></div>
+<ol class="flujo"><li><strong>Cámara IP</strong>Envía video por RTSP</li><li><strong>FFmpeg</strong>Lo recibe y lo corta en fragmentos</li><li><strong>HLS</strong>Conserva solo los últimos segundos</li><li><strong>Vigilante</strong>Reinicia si no llega imagen</li><li><strong>React</strong>Muestra el video al usuario</li></ol>
+<div class="dos"><form class="panel" id="opciones"><h2>Arma el comando</h2>
+<fieldset class="roles"><legend>Transporte</legend><label><input type="radio" name="transporte" value="tcp" checked> TCP</label><label><input type="radio" name="transporte" value="udp"> UDP</label></fieldset>
+<label for="segmento">Duración de cada fragmento: <strong id="v-segmento"></strong></label><input class="deslizar" id="segmento" name="segmento" type="range" min="1" max="6" value="2">
+<label for="ventana">Fragmentos que se guardan: <strong id="v-ventana"></strong></label><input class="deslizar" id="ventana" name="ventana" type="range" min="5" max="60" value="15">
+<div class="roles"><label><input type="checkbox" name="convertir"> Convertir a H.264</label></div>
+<pre tabindex="0"><code id="comando"></code></pre><ul id="efecto"></ul></form>
+<div class="panel"><h2>Provoca una falla</h2><p>¿Qué hace el sistema a las tres de la mañana si una cámara deja de responder?</p>
+<div class="botones"><button type="button" data-camara="normal">Cámara en orden</button><button type="button" data-camara="congelada">Congelar la imagen</button><button type="button" data-camara="cortada">Cortar la conexión</button></div>
+<h3 style="margin-top:1.25rem">Fragmentos recibidos</h3><div id="fragmentos" class="fragmentos" aria-hidden="true"></div><p id="salud"></p><ul id="bitacora" class="bitacora" aria-live="polite"></ul></div></div>
+<section class="bloque"><h2>El código</h2><p class="lectura">Está completo y se puede ejecutar. La dirección y la clave de la cámara van en una variable de entorno, nunca en el archivo.</p><div class="acciones" style="margin:0 0 1rem"><a class="boton" href="ejemplos/rtsp_hls.py" download>Descargar rtsp_hls.py</a><a class="boton" href="ejemplos/prueba_rtsp_hls.py" download>Descargar sus pruebas</a><a class="boton" href="camaras.html">Ver cámaras de ejemplo</a></div><pre tabindex="0" class="alto"><code id="codigo">Cargando…</code></pre></section>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Video en tiempo real y servicios que se recuperan solos</p></div><div><h2>Proyecto real similar</h2><p>Búferes de video continuos con vigilante, para armar evidencias y reportes.</p></div><div><h2>Con qué lo hice</h2><p>Python, RTSP, FFmpeg, HLS. <a href="tecnologia.html">Ver detalles</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>
