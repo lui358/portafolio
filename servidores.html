@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servidores, con terminal y sin ella | Luis Manuel Castro Moreno</title>
+<meta name="description" content="Una terminal Linux simulada para resolver tres problemas, y el mismo servidor visto por personal no especializado.">
+<meta property="og:title" content="Servidores, con terminal y sin ella | Luis Manuel Castro Moreno">
+<meta property="og:description" content="Una terminal Linux simulada para resolver tres problemas, y el mismo servidor visto por personal no especializado.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/servidor-ui.js"></script>
+</head>
+<body class="sala">
+<header><div class="ancho amplio">
+<a href="index.html"><strong>Luis Manuel Castro Moreno</strong></a>
+<nav aria-label="Principal"><a href="centro.html">Centro de control</a><a href="tecnologia.html">Tecnología</a><a href="index.html#casos">Casos</a><a href="index.html#trayectoria">Trayectoria</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<div class="ancho amplio">
+<div class="sala-cabeza"><div><a class="volver" href="index.html#isep">Volver a ISEP</a><h1>Servidores, con terminal y sin ella</h1><p>Administro servidores Linux por terminal y preparo ambientes gráficos para quien no es de Sistemas. Aquí hay un servidor con tres problemas: puedes resolverlos tú.</p></div><button type="button" id="reiniciar">Empezar de nuevo</button></div>
+<div class="servidor">
+<section class="sala consola" aria-label="Terminal"><div id="pantalla" role="log" tabindex="0" aria-label="Resultado de las órdenes"></div>
+<form id="linea-orden"><label for="orden">luis@servidor-demo:~$</label><input id="orden" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go"><button>Ejecutar</button></form></section>
+<div class="panel"><h2>Pendientes</h2><ul id="misiones" class="filas"></ul><h3>Pista</h3><div id="pista"></div></div>
+</div>
+<section class="bloque"><h2>El mismo servidor, para quien no usa terminal</h2><p class="lectura">El personal ve lo que necesita y puede reiniciar el sistema. No puede borrar archivos ni cambiar la seguridad. Lo que hagas arriba se refleja aquí.</p>
+<div class="panel"><ul id="estado" class="filas tres"></ul><div class="acciones"><button type="button" id="panel-reiniciar">Reiniciar el sistema de la escuela</button></div><p id="mensaje" role="status"></p></div></section>
+<section class="bloque"><h2>Dónde lo hice</h2><div class="tabla"><table><thead><tr><th scope="col">Trabajo</th><th scope="col">Qué tuve a cargo</th></tr></thead><tbody>
+<tr><th scope="row">Servidores de ISEP</th><td>Odoo Enterprise en servidores de DigitalOcean administrados por nosotros, con módulos propios en Python. También los campus en Moodle, sus bases de datos y sus respaldos.</td></tr>
+<tr><th scope="row">Windows Server</th><td>Sesiones con escritorio gráfico para que el personal no especializado trabajara sin usar la terminal.</td></tr>
+<tr><th scope="row">Servidores de mi trabajo actual</th><td>Linux con Docker, Nginx, bases de datos, respaldos automáticos e inteligencia artificial en equipo propio.</td></tr>
+<tr><th scope="row">Terminal en el navegador</th><td>Una página interna para ver el estado del servidor, manejar archivos y abrir una terminal real.</td></tr></tbody></table></div></section>
+<section class="bloque"><h2>Cómo funciona la terminal real en el navegador</h2><ol class="flujo"><li><strong>Navegador</strong>Muestra la terminal con xterm.js</li><li><strong>Nginx</strong>Pide contraseña antes de mostrar nada</li><li><strong>Servicio en Python</strong>Comprueba el permiso y el origen de la página</li><li><strong>Linux</strong>Abre una sesión de Bash sin privilegios de administrador</li></ol><p class="lectura">El texto viaja en ambos sentidos por WebSocket. Hay un límite de terminales abiertas y queda registro de cuándo se abre y se cierra cada una. Solo se usa dentro de la red de la empresa.</p></section>
+<p class="nota">La terminal de esta página es una simulación en JavaScript, con un servidor y problemas ficticios. No ejecuta órdenes reales ni se conecta a ningún equipo. <a href="https://github.com/lui358/portafolio/blob/main/js/servidor.js">Ver el código</a>.</p>
+<aside class="prueba"><div><h2>De mi CV</h2><p>Administración de servidores Linux y Windows Server</p></div><div><h2>Proyecto real similar</h2><p>Área de sistemas de ISEP y terminal web de mi trabajo actual.</p></div><div><h2>Con qué lo hice</h2><p>Linux, Bash, DigitalOcean, Odoo Enterprise, Python, Nginx, WebSocket, PostgreSQL, MariaDB y Windows Server. <a href="admisiones.html">Ver los módulos de Odoo</a></p></div></aside>
+</div>
+</main>
+<footer><div class="ancho amplio">Culiacán, Sinaloa, México. Las demos usan datos ficticios.</div></footer>
+</body>
+</html>

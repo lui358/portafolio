@@ -244,3 +244,15 @@ details{border-top:1px solid var(--linea);max-width:56rem}summary{cursor:pointer
 .personas button{justify-self:start;padding:.45rem .8rem}.personas .explica{margin-top:.35rem}
 .permisos strong{font-weight:400;color:var(--suave)}.permisos .abierto strong{font-weight:600;color:var(--tinta)}.permisos .abierto .dato{color:var(--marca);font-weight:600}
 .corta{max-height:24rem;overflow-y:auto;padding-right:.75rem}.corta .dato{display:block;font-size:.9rem}.corta [data-tipo=alerta] strong{color:var(--calor)}
+
+/* Servidores: terminal simulada */
+.servidor{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr);margin-bottom:1rem}
+@media(min-width:60rem){.servidor{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
+.servidor .panel h2{font-size:1.3rem}.servidor .panel h3{margin-top:1rem}
+section.consola{border:1px solid var(--linea);border-radius:.5rem;padding:0;display:flex;flex-direction:column;overflow:hidden}
+#pantalla,#linea-orden label,#orden,.codigo{font-family:ui-monospace,"DejaVu Sans Mono",Consolas,monospace;font-size:.95rem}
+#pantalla{flex:1 1 auto;height:26rem;overflow:auto;padding:1rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+#pantalla .orden{color:var(--marca);margin-top:.5rem}#pantalla .falla{color:var(--calor)}#pantalla .logro{color:var(--medio);font-weight:700}#pantalla .tenue{color:var(--suave)}
+#linea-orden{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;border-top:1px solid var(--linea);padding:.75rem 1rem}
+#linea-orden label{color:var(--marca)}#orden{flex:1 1 12rem;min-width:0;min-height:2.75rem;font-size:1rem;background:transparent;color:var(--tinta);border:1px solid var(--linea);border-radius:.4rem;padding:.4rem .6rem}
+.codigo{text-align:left;overflow-wrap:anywhere;width:100%}#mensaje{min-height:1.7em;margin:.75rem 0 0}
